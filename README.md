@@ -14,6 +14,8 @@ Ward-Beck Systems M606. Wiki page: [M606 on WBSps.ca](https://wardbecksystems.gi
 
 **On the WBSps forum (2006|39 - 2014|47):** [2 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [19xx - M606 - wbsps - promo - m606 monitor amp - back.jpg](MANUALS/19xx%20-%20M606%20-%20wbsps%20-%20promo%20-%20m606%20monitor%20amp%20-%20back.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
